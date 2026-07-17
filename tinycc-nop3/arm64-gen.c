@@ -1785,10 +1785,6 @@ ST_FUNC void gfunc_epilog(void)
         total_alt_junk++;
 }
 
-printf("Total Junk Instructions : %d\n", total_junk); // FOR DEBUGGIN
-printf("ARM64 NOPs             : %d\n", total_nops); // FOR DEBUGGING
-printf("Alternative Junk       : %d\n", total_alt_junk); // FOR DEBUGGING
-
     o(0xd65f03c0); // ret
 
 #ifdef TCC_TARGET_PE
